@@ -1,0 +1,5 @@
+# Pinned inputs are hashed byte-for-byte (PIN.json / SHA256SUMS): keep LF on every OS, incl. Windows checkouts.
+benchmarks/** text eol=lf
+agent_harness/** text eol=lf
+slices/** text eol=lf
+requirements.lock text eol=lf
